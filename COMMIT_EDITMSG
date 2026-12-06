@@ -1,0 +1,7 @@
+Application Android de dimensionnement PV autonome
+
+Calculateur hors ligne (WebView) reprenant les formules du classeur
+Dimensionnement_PV_autonome.xlsx, avec compilation de l'APK par GitHub Actions.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Di6Yg7tgxDxrgyF37mrngb
